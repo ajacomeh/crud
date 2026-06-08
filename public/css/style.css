@@ -1,0 +1,89 @@
+:root {
+
+    --primario: #2563eb;
+    --primario-hover: #1d4ed8;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --blanco: #ffffff;
+    --gris: #f3f4f6;
+    --borde: #d1d5db;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: var(--gris);
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 10px;
+    border: 1px solid var(--borde);
+    border-radius: 5px;
+}
+
+.checkbox {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    background: var(--primario);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid var(--borde);
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: var(--primario);
+    color: white;
+}

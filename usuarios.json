@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1780876992914,
+    "nombre": "Aaron Jacome",
+    "edad": 20,
+    "activo": true
+  },
+  {
+    "id": 1780877023519,
+    "nombre": "Juan",
+    "edad": 10,
+    "activo": false
+  }
+]

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CRUD Usuarios</title>
+    <link rel="stylesheet"
+          href="./css/style.css">
+</head>
+
+<body>
+<header>
+    <h1>CRUD DE USUARIOS</h1>
+</header>
+
+<main>
+    <section class="formulario">
+        <h2>Registrar Usuario</h2>
+        <form id="formUsuario">
+            <input
+                type="hidden"
+                id="idUsuario">
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre"
+                required>
+            <input
+                type="number"
+                id="edad"
+                placeholder="Edad"
+                required>
+            <label class="checkbox">
+                <input
+                    type="checkbox"
+                    id="activo">
+                Usuario Activo
+            </label>
+            <button type="submit">
+                Guardar Usuario
+            </button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Listado de Usuarios</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Activo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaUsuarios">
+            </tbody>
+        </table>
+    </section>
+
+</main>
+<script src="./js/crud.js"></script>
+</body>
+</html>
